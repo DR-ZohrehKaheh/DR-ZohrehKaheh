@@ -1,53 +1,45 @@
 # Dr. Zohreh Kaheh
-https://orcid.org/0000-0002-8518-8545
 
-**[Research website — publications, projects and teaching](https://dr-zohrehkaheh.github.io/)**
-
-**Data Science · Machine Learning · Bayesian Modelling**  
+**Machine learning · Bayesian computation · Operations research**  
 Helsinki, Finland
 
-I am a researcher in machine learning, Bayesian computation and operations research, with a PhD in Industrial Engineering. My work focuses on forecasting, uncertainty quantification and optimisation, with applications in supply chains, energy systems and operational decision support. My experience spans computational research, software development, university teaching and research supervision.
+[Research website](https://dr-zohrehkaheh.github.io/) · [Projects](https://dr-zohrehkaheh.github.io/research.html) · [Research software](https://dr-zohrehkaheh.github.io/software.html) · [Publications](https://dr-zohrehkaheh.github.io/publications.html) · [Teaching](https://dr-zohrehkaheh.github.io/teaching.html) · [ORCID](https://orcid.org/0000-0002-8518-8545)
 
-## Applied data science projects
+I study how uncertainty affects decisions in supply chains and energy systems. My work combines forecasting, statistical modelling and optimisation. I hold a PhD in Industrial Engineering and have taught university courses and supervised student research.
 
-| Project | Focus | Verification | Software citation / archive |
-|---|---|---|---|
-| [Marketplace SQL Analytics](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics) | SQL/SQLite and Python; customer segmentation, category performance and seller concentration | Nine independently reconciled SQL analyses; 36 tests; Ubuntu and Windows CI | [DOI](https://doi.org/10.5281/zenodo.23435889) · [Citation metadata](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/blob/main/CITATION.cff) |
-| [AI Delivery Risk Intelligence](https://github.com/DR-ZohrehKaheh/ai-delivery-risk-intelligence) | XGBoost delivery-risk ranking, temporal validation and Streamlit decision support | Dataset-independent tests and documented historical evaluation | [DOI](https://doi.org/10.5281/zenodo.23324488) · [Citation metadata](https://github.com/DR-ZohrehKaheh/ai-delivery-risk-intelligence/blob/main/CITATION.cff) |
+## Applied data science and optimisation
 
-Marketplace SQL Analytics combines SQL analysis with Python ingestion, validation and reporting. It processes separately obtained historical Olist data and includes input validation, reproducible reporting and explicit metric definitions. The published version focuses on descriptive analytics; production-service deployment is outside its scope. [Methods and verification](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/blob/main/docs/VALIDATION.md).
+### [Supply Chain Decision Lab](https://github.com/DR-ZohrehKaheh/supply-chain-decision-lab)
+
+How much should a manufacturer order when demand and deliveries are uncertain? This Python and Streamlit project compares four purchasing policies using stochastic optimisation and Monte Carlo simulation. The dashboard shows how the budget and risk preference affect cost and shortages.
+
+In 5,000 simulated weeks under stress, the mean-CVaR policy met **93.4%** of weekly demand on average, compared with **91.5%** for the expected-cost policy. The case uses synthetic data. Validation includes 56 automated tests and 120 comparisons with a second mathematical formulation.
+
+[Results](https://github.com/DR-ZohrehKaheh/supply-chain-decision-lab/blob/main/results/RESULTS.md) · [Methods](https://github.com/DR-ZohrehKaheh/supply-chain-decision-lab/blob/main/docs/METHODS.md) · [Verification](https://github.com/DR-ZohrehKaheh/supply-chain-decision-lab/blob/main/docs/VALIDATION.md) · [Citation](https://github.com/DR-ZohrehKaheh/supply-chain-decision-lab/blob/main/CITATION.cff)
+
+### [Marketplace SQL Analytics](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics)
+
+Nine SQLite analyses explore customer segments, category performance and seller concentration in historical Olist data. Python handles ingestion and reporting. Independent calculations verify the results, and 36 tests run on Ubuntu and Windows.
+
+[Verification](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/blob/main/docs/VALIDATION.md) · [DOI](https://doi.org/10.5281/zenodo.23435889) · [Citation](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/blob/main/CITATION.cff)
 
 ### [AI Delivery Risk Intelligence](https://github.com/DR-ZohrehKaheh/ai-delivery-risk-intelligence)
 
-A Python research prototype for e-commerce delivery-risk ranking and interactive decision support, developed by Zohreh Kaheh. It combines **XGBoost, scikit-learn and Streamlit** with temporal validation, probability-calibration diagnostics and bootstrap intervals for performance metrics.
+A Streamlit prototype ranks e-commerce orders by delivery risk using XGBoost and scikit-learn. It supports individual orders and batches. Historical evaluation covers chronological validation, calibration diagnostics and bootstrap intervals. The scores are experimental rankings.
 
-The project includes single-order and batch risk scoring, a dashboard preview, research notebooks, automated tests and documented historical evaluation results. The published version is a research demonstration; operational deployment and prospective validation are outside its scope.
+[Release v0.1.0](https://github.com/DR-ZohrehKaheh/ai-delivery-risk-intelligence/releases/tag/v0.1.0) · [DOI](https://doi.org/10.5281/zenodo.23324488) · [Citation](https://github.com/DR-ZohrehKaheh/ai-delivery-risk-intelligence/blob/main/CITATION.cff)
 
-[Release v0.1.0](https://github.com/DR-ZohrehKaheh/ai-delivery-risk-intelligence/releases/tag/v0.1.0) · [Archived version DOI: 10.5281/zenodo.23324488](https://doi.org/10.5281/zenodo.23324488) · [Citation metadata](https://github.com/DR-ZohrehKaheh/ai-delivery-risk-intelligence/blob/main/CITATION.cff)
+## Research with student collaborators
 
-## Research projects with student collaborators
+I taught the methods, supervised the initial implementations and contributed to further software development and validation. Each repository documents the contributions.
 
-As project supervisor, I taught the concepts and methodology, guided the students’ initial implementations, and contributed to code improvement and validation. The four projects below credit each student collaborator and document my supervisory, methodological and software contributions.
+| Project | Student collaborator | Research focus | Archive |
+| --- | --- | --- | --- |
+| [Short-term load forecasting](https://github.com/DR-ZohrehKaheh/load-forecasting-benchmark) | Lei Xing | Benchmarking tree and neural models with chronological validation | [DOI](https://doi.org/10.5281/zenodo.23335492) · [Citation](https://github.com/DR-ZohrehKaheh/load-forecasting-benchmark/blob/main/CITATION.cff) |
+| [Supply-chain anomaly ranking](https://github.com/DR-ZohrehKaheh/supply-chain-risk-modelling) | Yuyang Zhang | Comparing temporal, graph and hypergraph models in PyTorch | [DOI](https://doi.org/10.5281/zenodo.23312621) · [Citation](https://github.com/DR-ZohrehKaheh/supply-chain-risk-modelling/blob/main/CITATION.cff) |
+| [Classification validation and scoring](https://github.com/DR-ZohrehKaheh/classification-validation) | Ruihan Sun | Evaluating probability calibration and testing batch predictions | [DOI](https://doi.org/10.5281/zenodo.23312435) · [Citation](https://github.com/DR-ZohrehKaheh/classification-validation/blob/main/CITATION.cff) |
+| [Bayesian spatial modelling](https://github.com/DR-ZohrehKaheh/bayesian-spatial-modelling) | Jingxuan Hu | Simulating spatial data and checking MCMC chains in C++ and Python | [DOI](https://doi.org/10.5281/zenodo.23312496) · [Citation](https://github.com/DR-ZohrehKaheh/bayesian-spatial-modelling/blob/main/CITATION.cff) |
 
-| Project | Methods and tools | Student collaborator | Software citation / archive |
-|---|---|---|---|
-| [Short-term load forecasting benchmark](https://github.com/DR-ZohrehKaheh/load-forecasting-benchmark) | Chronological evaluation, past-only features, baselines, Random Forest, LightGBM, LSTM and Transformer · Python, scikit-learn, PyTorch | Lei Xing | [DOI](https://doi.org/10.5281/zenodo.23335492) · [Citation metadata](https://github.com/DR-ZohrehKaheh/load-forecasting-benchmark/blob/main/CITATION.cff) |
-| [Supply-chain anomaly ranking](https://github.com/DR-ZohrehKaheh/supply-chain-risk-modelling) | Temporal, graph and hypergraph models; chronological evaluation · Python, PyTorch | Yuyang Zhang | [DOI](https://doi.org/10.5281/zenodo.23312621) · [Citation metadata](https://github.com/DR-ZohrehKaheh/supply-chain-risk-modelling/blob/main/CITATION.cff) |
-| [Classification validation and scoring](https://github.com/DR-ZohrehKaheh/classification-validation) | Validation design, probability calibration and batch inference · Python, scikit-learn | Ruihan Sun | [DOI](https://doi.org/10.5281/zenodo.23312435) · [Citation metadata](https://github.com/DR-ZohrehKaheh/classification-validation/blob/main/CITATION.cff) |
-| [Bayesian spatial modelling](https://github.com/DR-ZohrehKaheh/bayesian-spatial-modelling) | Native sampling, simulation and trace diagnostics · C++, Python | Jingxuan Hu | [DOI](https://doi.org/10.5281/zenodo.23312496) · [Citation metadata](https://github.com/DR-ZohrehKaheh/bayesian-spatial-modelling/blob/main/CITATION.cff) |
+## Citation and reuse
 
-## Methods, contributions and citation
-
-Each project links to its methods, execution instructions, validation record and contributor credits. The repositories distinguish research demonstrations from operationally validated applications, and historical or synthetic inputs are identified in their documentation.
-
-For citation, use the project’s `CITATION.cff` or `CITATION.bib`. Software DOIs identify archived releases; include a commit identifier when referring to a later revision. Research publications and software have separate citations.
-
-Source code is publicly available for review and citation. Reuse terms are documented in each repository. Technical questions can be raised through the relevant repository’s Issues page.
-
-## Current interests
-
-- Data quality, model evaluation and reliable analytical workflows.
-- Machine learning for supply-chain analytics, energy forecasting and operational decision support.
-- Bayesian inference and uncertainty-aware modelling.
-- Translating technical analysis into clear, useful decisions.
-
+Use the repository’s citation metadata for the archived software version. For later revisions, include the commit identifier. Related research papers have separate citations. Each repository explains its reuse terms. For technical questions, open an issue in the relevant repository.

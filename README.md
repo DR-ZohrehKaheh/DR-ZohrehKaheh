@@ -13,19 +13,19 @@ I study how uncertainty affects decisions in supply chains and energy systems. M
 
 How much should a manufacturer order when demand and deliveries are uncertain? This Python and Streamlit project compares four purchasing policies using stochastic optimisation and Monte Carlo simulation. The dashboard shows how the budget and risk preference affect cost and shortages.
 
-In 5,000 simulated weeks under stress, the mean-CVaR policy met **93.4%** of weekly demand on average, compared with **91.5%** for the expected-cost policy. The case uses synthetic data. Validation includes 56 automated tests and 120 comparisons with a second mathematical formulation.
+Across 5,000 independent, simulated stress scenarios, the policy that accounts for tail risk met **93.4%** of weekly demand on average. The policy that minimised expected cost met **91.5%**. Each scenario represents one week at a fictional manufacturer. The checks include 56 automated tests and 120 comparisons with a second mathematical formulation.
 
 [Results](https://github.com/DR-ZohrehKaheh/supply-chain-decision-lab/blob/main/results/RESULTS.md) · [Methods](https://github.com/DR-ZohrehKaheh/supply-chain-decision-lab/blob/main/docs/METHODS.md) · [Verification](https://github.com/DR-ZohrehKaheh/supply-chain-decision-lab/blob/main/docs/VALIDATION.md) · [DOI](https://doi.org/10.5281/zenodo.25575270) · [Citation](https://github.com/DR-ZohrehKaheh/supply-chain-decision-lab/blob/main/CITATION.cff)
 
 ### [Marketplace SQL Analytics](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics)
 
-Nine SQLite analyses explore customer segments, category performance and seller concentration in historical Olist data. Python handles ingestion and reporting. Independent calculations verify the results, and 36 tests run on Ubuntu and Windows.
+Nine SQLite queries measure customer segments, category sales and seller concentration in historical Olist data. A separate Python implementation checks each query against the underlying tables. The test suite runs 36 tests on both Ubuntu and Windows.
 
 [Verification](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/blob/main/docs/VALIDATION.md) · [DOI](https://doi.org/10.5281/zenodo.23435889) · [Citation](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/blob/main/CITATION.cff)
 
-### [AI Delivery Risk Intelligence](https://github.com/DR-ZohrehKaheh/ai-delivery-risk-intelligence)
+### [E-commerce Delivery Risk Ranking](https://github.com/DR-ZohrehKaheh/ai-delivery-risk-intelligence)
 
-A Streamlit prototype ranks e-commerce orders by delivery risk using XGBoost and scikit-learn. It supports individual orders and batches. Historical evaluation covers chronological validation, calibration diagnostics and bootstrap intervals. The scores are experimental rankings.
+I used XGBoost to rank orders by the risk of late delivery. The Streamlit dashboard scores individual orders and batches. On 12,507 historical Olist orders with confirmed delivery, 8.71% of orders in the highest-scoring tenth arrived late, compared with 4.81% overall. Calibration varied over time, so the scores are useful for comparing orders within this sample and cannot establish the probability of delay for a new order.
 
 [Release v0.1.0](https://github.com/DR-ZohrehKaheh/ai-delivery-risk-intelligence/releases/tag/v0.1.0) · [DOI](https://doi.org/10.5281/zenodo.23324488) · [Citation](https://github.com/DR-ZohrehKaheh/ai-delivery-risk-intelligence/blob/main/CITATION.cff)
 
@@ -37,8 +37,8 @@ I taught the methods, supervised the initial implementations and contributed to 
 | --- | --- | --- | --- |
 | [Short-term load forecasting](https://github.com/DR-ZohrehKaheh/load-forecasting-benchmark) | Lei Xing | Benchmarking tree and neural models with chronological validation | [DOI](https://doi.org/10.5281/zenodo.23335492) · [Citation](https://github.com/DR-ZohrehKaheh/load-forecasting-benchmark/blob/main/CITATION.cff) |
 | [Supply-chain anomaly ranking](https://github.com/DR-ZohrehKaheh/supply-chain-risk-modelling) | Yuyang Zhang | Comparing temporal, graph and hypergraph models in PyTorch | [DOI](https://doi.org/10.5281/zenodo.23312621) · [Citation](https://github.com/DR-ZohrehKaheh/supply-chain-risk-modelling/blob/main/CITATION.cff) |
-| [Classification validation and scoring](https://github.com/DR-ZohrehKaheh/classification-validation) | Ruihan Sun | Evaluating probability calibration and testing batch predictions | [DOI](https://doi.org/10.5281/zenodo.23312435) · [Citation](https://github.com/DR-ZohrehKaheh/classification-validation/blob/main/CITATION.cff) |
-| [Bayesian spatial modelling](https://github.com/DR-ZohrehKaheh/bayesian-spatial-modelling) | Jingxuan Hu | Simulating spatial data and checking MCMC chains in C++ and Python | [DOI](https://doi.org/10.5281/zenodo.23312496) · [Citation](https://github.com/DR-ZohrehKaheh/bayesian-spatial-modelling/blob/main/CITATION.cff) |
+| [Classification validation and scoring](https://github.com/DR-ZohrehKaheh/classification-validation) | Ruihan Sun | Comparing spatial and temporal holdouts for wildfire labels and testing calibrated batch scores | [DOI](https://doi.org/10.5281/zenodo.23312435) · [Citation](https://github.com/DR-ZohrehKaheh/classification-validation/blob/main/CITATION.cff) |
+| [Bayesian spatial modelling](https://github.com/DR-ZohrehKaheh/bayesian-spatial-modelling) | Jingxuan Hu | Checking birth–death MCMC traces across six simulated spatial datasets | [DOI](https://doi.org/10.5281/zenodo.23312496) · [Citation](https://github.com/DR-ZohrehKaheh/bayesian-spatial-modelling/blob/main/CITATION.cff) |
 
 ## Citation and reuse
 

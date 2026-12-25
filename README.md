@@ -4,11 +4,9 @@
 
 [Applied projects](https://dr-zohrehkaheh.github.io/software.html) · [Download CV (PDF)](https://dr-zohrehkaheh.github.io/assets/Zohreh-Kaheh-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/dr-zohreh-kaheh/) · [Website](https://dr-zohrehkaheh.github.io/)
 
-I build forecasting and optimisation models for supply chains and energy systems. My projects explore how much to order under uncertainty, which deliveries to review first and how to compare electricity demand forecasts fairly.
+I build forecasting and optimisation models for supply chains and energy systems. I hold a PhD in Industrial Engineering and have conducted postdoctoral research in Edinburgh and Vaasa.
 
-I hold a PhD in Industrial Engineering and have conducted postdoctoral research in Edinburgh and Vaasa. My work includes workflow optimisation for the EU-funded COGITO digital twin project and research on manufacturing and logistics in Finland.
-
-**Tools** · Python, SQL, SQLite, SciPy, scikit-learn, XGBoost, PyTorch, Streamlit and GitHub Actions
+**Tools** · Python, SQL, SciPy, scikit-learn, XGBoost, PyTorch and Streamlit
 
 ## Selected applied projects
 
@@ -16,7 +14,9 @@ I hold a PhD in Industrial Engineering and have conducted postdoctoral research 
 
 I built a Python and Streamlit tool to compare four procurement policies. In 5,000 simulated stress scenarios, the risk-aware plan met **93.36% of demand** on average versus **91.51%** for the plan minimising expected cost. It cost 1.94% more on average in the baseline simulation and 4.30% less under stress.
 
-[Results](https://github.com/DR-ZohrehKaheh/supply-chain-decision-lab/blob/main/results/RESULTS.md) · [Methods](https://github.com/DR-ZohrehKaheh/supply-chain-decision-lab/blob/main/docs/METHODS.md) · [Verification](https://github.com/DR-ZohrehKaheh/supply-chain-decision-lab/blob/main/docs/VALIDATION.md) · [DOI](https://doi.org/10.5281/zenodo.25575270) · [Citation](https://github.com/DR-ZohrehKaheh/supply-chain-decision-lab/blob/main/CITATION.cff)
+[![Weekly costs for two purchasing plans under baseline and stress conditions](https://raw.githubusercontent.com/DR-ZohrehKaheh/supply-chain-decision-lab/main/results/procurement-comparison.svg)](https://dr-zohrehkaheh.github.io/procurement.html)
+
+[Compare four plans](https://dr-zohrehkaheh.github.io/procurement.html) · [Results](https://github.com/DR-ZohrehKaheh/supply-chain-decision-lab/blob/main/results/RESULTS.md) · [Methods](https://github.com/DR-ZohrehKaheh/supply-chain-decision-lab/blob/main/docs/METHODS.md) · [Verification](https://github.com/DR-ZohrehKaheh/supply-chain-decision-lab/blob/main/docs/VALIDATION.md) · [DOI](https://doi.org/10.5281/zenodo.25575270) · [Citation](https://github.com/DR-ZohrehKaheh/supply-chain-decision-lab/blob/main/CITATION.cff)
 
 ### [E-commerce Delivery Risk Ranking](https://github.com/DR-ZohrehKaheh/ai-delivery-risk-intelligence)
 
@@ -28,7 +28,7 @@ I built an XGBoost and Streamlit workflow to prioritise delivery reviews. In a h
 
 I developed nine SQLite reports on customer segments, category sales and seller concentration. I independently checked their outputs in Python against **99,441 historical orders** and 112,650 order items. The linked report uses separate synthetic data.
 
-[Seller report](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/blob/main/docs/SELLER_REPORT.md) · [Verification](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/blob/main/docs/VALIDATION.md) · [DOI](https://doi.org/10.5281/zenodo.23435889) · [Citation](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/blob/main/CITATION.cff)
+[Explore seller concentration](https://dr-zohrehkaheh.github.io/sellers.html) · [Seller report](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/blob/main/docs/SELLER_REPORT.md) · [Verification](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/blob/main/docs/VALIDATION.md) · [DOI](https://doi.org/10.5281/zenodo.23435889) · [Citation](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/blob/main/CITATION.cff)
 
 ## Research with student collaborators
 

@@ -1,37 +1,38 @@
-# Dr. Zohreh Kaheh
+# Dr Zohreh Kaheh
 
-**Machine learning · Bayesian computation · Operations research**  
-Helsinki, Finland
+**Applied Data Science & Operations Research** · Helsinki, Finland
 
-[Research website](https://dr-zohrehkaheh.github.io/) · [Projects](https://dr-zohrehkaheh.github.io/research.html) · [Research software](https://dr-zohrehkaheh.github.io/software.html) · [Publications](https://dr-zohrehkaheh.github.io/publications.html) · [Teaching](https://dr-zohrehkaheh.github.io/teaching.html) · [ORCID](https://orcid.org/0000-0002-8518-8545)
+[Applied projects](https://dr-zohrehkaheh.github.io/software.html) · [Download CV (PDF)](https://dr-zohrehkaheh.github.io/assets/Zohreh-Kaheh-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/dr-zohreh-kaheh/) · [Website](https://dr-zohrehkaheh.github.io/)
 
-I study how uncertainty affects decisions in supply chains and energy systems. My work combines forecasting, statistical modelling and optimisation. I hold a PhD in Industrial Engineering and have taught university courses and supervised student research.
+I build forecasting and optimisation models for supply chains and energy systems. My projects explore how much to order under uncertainty, which deliveries to review first and how to compare electricity demand forecasts fairly.
 
-## Applied data science and optimisation
+I hold a PhD in Industrial Engineering and have conducted postdoctoral research in Edinburgh and Vaasa. My work includes workflow optimisation for the EU-funded COGITO digital twin project and research on manufacturing and logistics in Finland.
+
+**Tools** · Python, SQL, SQLite, SciPy, scikit-learn, XGBoost, PyTorch, Streamlit and GitHub Actions
+
+## Selected applied projects
 
 ### [Supply Chain Decision Lab](https://github.com/DR-ZohrehKaheh/supply-chain-decision-lab)
 
-How much should a manufacturer order when demand and deliveries are uncertain? This Python and Streamlit project compares four purchasing policies using stochastic optimisation and Monte Carlo simulation. The dashboard shows how the budget and risk preference affect cost and shortages.
-
-Across 5,000 independent, simulated stress scenarios, the policy that accounts for tail risk met **93.4%** of weekly demand on average. The policy that minimised expected cost met **91.5%**. Each scenario represents one week at a fictional manufacturer. The checks include 56 automated tests and 120 comparisons with a second mathematical formulation.
+I built a Python and Streamlit tool to compare four procurement policies. In 5,000 simulated stress scenarios, the risk-aware plan met **93.36% of demand** on average versus **91.51%** for the plan minimising expected cost. It cost 1.94% more on average in the baseline simulation and 4.30% less under stress.
 
 [Results](https://github.com/DR-ZohrehKaheh/supply-chain-decision-lab/blob/main/results/RESULTS.md) · [Methods](https://github.com/DR-ZohrehKaheh/supply-chain-decision-lab/blob/main/docs/METHODS.md) · [Verification](https://github.com/DR-ZohrehKaheh/supply-chain-decision-lab/blob/main/docs/VALIDATION.md) · [DOI](https://doi.org/10.5281/zenodo.25575270) · [Citation](https://github.com/DR-ZohrehKaheh/supply-chain-decision-lab/blob/main/CITATION.cff)
 
-### [Marketplace SQL Analytics](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics)
-
-Nine SQLite queries measure customer segments, category sales and seller concentration in historical Olist data. A separate Python implementation checks each query against the underlying tables. The test suite runs 36 tests on both Ubuntu and Windows.
-
-[Verification](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/blob/main/docs/VALIDATION.md) · [DOI](https://doi.org/10.5281/zenodo.23435889) · [Citation](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/blob/main/CITATION.cff)
-
 ### [E-commerce Delivery Risk Ranking](https://github.com/DR-ZohrehKaheh/ai-delivery-risk-intelligence)
 
-I used XGBoost to rank orders by the risk of late delivery. The Streamlit dashboard scores individual orders and batches. On 12,507 historical Olist orders with confirmed delivery, 8.71% of orders in the highest-scoring tenth arrived late, compared with 4.81% overall. Calibration varied over time, so the scores are useful for comparing orders within this sample and cannot establish the probability of delay for a new order.
+I built an XGBoost and Streamlit workflow to prioritise delivery reviews. In a historical test of 12,507 orders with confirmed delivery dates, the top 10% by model score contained **18.1% of all late deliveries**. Calibration varied over time, so I use the scores for ranking.
 
-[Release v0.1.0](https://github.com/DR-ZohrehKaheh/ai-delivery-risk-intelligence/releases/tag/v0.1.0) · [DOI](https://doi.org/10.5281/zenodo.23324488) · [Citation](https://github.com/DR-ZohrehKaheh/ai-delivery-risk-intelligence/blob/main/CITATION.cff)
+[Dashboard example](https://github.com/DR-ZohrehKaheh/ai-delivery-risk-intelligence/blob/main/docs/README.md) · [Release v0.1.0](https://github.com/DR-ZohrehKaheh/ai-delivery-risk-intelligence/releases/tag/v0.1.0) · [DOI](https://doi.org/10.5281/zenodo.23324488) · [Citation](https://github.com/DR-ZohrehKaheh/ai-delivery-risk-intelligence/blob/main/CITATION.cff)
+
+### [Marketplace SQL Analytics](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics)
+
+I developed nine SQLite reports on customer segments, category sales and seller concentration. I independently checked their outputs in Python against **99,441 historical orders** and 112,650 order items. The linked report uses separate synthetic data.
+
+[Seller report](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/blob/main/docs/SELLER_REPORT.md) · [Verification](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/blob/main/docs/VALIDATION.md) · [DOI](https://doi.org/10.5281/zenodo.23435889) · [Citation](https://github.com/DR-ZohrehKaheh/marketplace-sql-analytics/blob/main/CITATION.cff)
 
 ## Research with student collaborators
 
-I taught the methods, supervised the initial implementations and contributed to further software development and validation. Each repository documents the contributions.
+I supervised eight undergraduate projects across two academic years and led quantitative modules for cohorts of over 100 students. For the four projects below, I taught the methods, supervised the initial implementations and contributed to further software development and validation. Each repository documents the contributions.
 
 | Project | Student collaborator | Research focus | Archive |
 | --- | --- | --- | --- |
@@ -39,6 +40,8 @@ I taught the methods, supervised the initial implementations and contributed to 
 | [Supply-chain anomaly ranking](https://github.com/DR-ZohrehKaheh/supply-chain-risk-modelling) | Yuyang Zhang | Comparing temporal, graph and hypergraph models in PyTorch | [DOI](https://doi.org/10.5281/zenodo.23312621) · [Citation](https://github.com/DR-ZohrehKaheh/supply-chain-risk-modelling/blob/main/CITATION.cff) |
 | [Classification validation and scoring](https://github.com/DR-ZohrehKaheh/classification-validation) | Ruihan Sun | Comparing spatial and temporal holdouts for wildfire labels and testing calibrated batch scores | [DOI](https://doi.org/10.5281/zenodo.23312435) · [Citation](https://github.com/DR-ZohrehKaheh/classification-validation/blob/main/CITATION.cff) |
 | [Bayesian spatial modelling](https://github.com/DR-ZohrehKaheh/bayesian-spatial-modelling) | Jingxuan Hu | Checking birth–death MCMC traces across six simulated spatial datasets | [DOI](https://doi.org/10.5281/zenodo.23312496) · [Citation](https://github.com/DR-ZohrehKaheh/bayesian-spatial-modelling/blob/main/CITATION.cff) |
+
+[Research & grants](https://dr-zohrehkaheh.github.io/research.html) · [Teaching](https://dr-zohrehkaheh.github.io/teaching.html) · [Publications](https://dr-zohrehkaheh.github.io/publications.html) · [ORCID](https://orcid.org/0000-0002-8518-8545)
 
 ## Citation and reuse
 
